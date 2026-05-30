@@ -1,0 +1,15 @@
+D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5
+D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5
+D5 D5 D8 D8 D8 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D8 D8 D8 D8 D8 D8 D5 D5
+D5 D6 .. .. .. D4 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D6 .. .. .. .. .. .. D4 D5	
+D5 D6 .. .. .. D4 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D6 .. .. .. .. .. .. D4 D5
+D5 D6 .. .. .. D4 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D6 .. .. .. .. .. .. D4 D5
+D5 D6 .. .. .. D7 D5 D5 D5 D5 D5 D5 D5 D5 D5 D5 D9 .. .. .. .. .. .. D4 D5
+D5 D6 .. .. .. .. D7 D5 D5 D5 D5 D5 D5 D5 D5 D9 .. .. VV .. VV .. .. D4 D5
+D5 D6 .. .. .. .. .. D7 D8 D8 D8 D8 D8 D8 D9 .. .. .. .. .. .. .. .. D4 D5
+D5 D6 .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. D4 D5
+D5 D6 .. .. .. .. .. .. .. .. .. .. .. .. .. .. G1 G1 G1 G1 .. .. .. D4 D5
+D5 D6 .. .. .. .. ,, .. .. .. .. .. .. .. .. ,, G1 G1 G1 G1 .. .. .. D4 D5
+D5 D6 11 22 .. .. ,, .. AA .. .. AA .. .. AA ,, G1 G1 G1 G1 .. XX .. D4 D5
+D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2 D2
+

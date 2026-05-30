@@ -1,0 +1,22 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "DesktopGL Debug",
+            "type": "coreclr",
+			"request": "launch",
+			"preLaunchTask": "Debug DesktopGL Build",
+			"program": "${workspaceFolder}/Platformer2D.DesktopGL/bin/Debug/net8.0/Platformer2D.DesktopGL.exe",
+        },
+        {
+            "name": "WindowsDX Debug",
+            "type": "coreclr",
+			"request": "launch",
+			"preLaunchTask": "Debug WindowsDX Build",
+			"program": "${workspaceFolder}/Platformer2D.WindowsDX/bin/Debug/net8.0-windows/Platformer2D.WindowsDX.exe",
+        }
+    ]
+}
